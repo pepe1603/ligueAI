@@ -2,7 +2,8 @@
 // UHeader y UFooter traen su propio contenedor; solo el contenido necesita UContainer.
 // El ancho sale de --ui-container (assets/css/main.css).
 const links = [
-  { label: 'Inicio', to: '/' }
+  { label: 'Inicio', to: '/' },
+  { label: 'Favoritas', to: '/favoritas' }
 ]
 </script>
 

@@ -303,7 +303,7 @@ Run: `pnpm e2e`. Expected: PASS.
 **Interfaces:**
 - Consumes: `PHRASES['invitar-salir']`, `pickPhrases`, `<PhraseCard />`.
 
-- [ ] **Step 1: Escribir la prueba que falla**
+- [x] **Step 1: Escribir la prueba que falla**
 
 ```ts
 test('cinco pasos y un ejemplo', async ({ page }) => {
@@ -315,13 +315,13 @@ test('cinco pasos y un ejemplo', async ({ page }) => {
 ```
 `UMain` de la plantilla ya aporta `<main>`. Run: `pnpm e2e`. Expected: FAIL.
 
-- [ ] **Step 2: Implementar**
+- [x] **Step 2: Implementar**
 
 Lista ordenada: "Empieza con algo ligero."; "Busca un detalle personal."; "Coquetea sin presionar."; "Propón un plan concreto."; "Deja una salida cómoda para decir que no." El botón elige una frase al azar entre todos los tonos de `invitar-salir`.
 
-- [ ] **Step 3: Verificar** `pnpm e2e` → PASS.
+- [x] **Step 3: Verificar** `pnpm e2e` → PASS.
 
-- [ ] **Step 4: Commit** `feat: guía para invitar a salir` y flujo de "Forma de trabajo"
+- [x] **Step 4: Commit** `feat: guía para invitar a salir` y flujo de "Forma de trabajo"
 
 ### Task 6: Repaso y publicación
 

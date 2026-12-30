@@ -36,3 +36,14 @@ test('guardar en una pestaña no borra lo guardado en otra', async ({ context })
   await one.goto('/favoritas')
   await expect(one.getByRole('button', { name: 'Quitar' })).toHaveCount(2)
 })
+
+test('si no se puede guardar, avisa a la vista junto al botón', async ({ page }) => {
+  await page.addInitScript(() => {
+    Storage.prototype.setItem = () => {
+      throw new DOMException('lleno', 'QuotaExceededError')
+    }
+  })
+  await page.goto('/generador')
+  await page.getByRole('button', { name: 'Favorita' }).last().click()
+  await expect(page.getByRole('listitem').filter({ hasText: 'No se pudo guardar la favorita.' })).toBeInViewport()
+})

@@ -10,7 +10,10 @@ const links = [
 
 <template>
   <div class="flex min-h-svh flex-col">
-    <UHeader title="ligueAI">
+    <UHeader
+      title="ligueAI"
+      :menu="{ title: 'Menú', description: 'Navegación principal' }"
+    >
       <UNavigationMenu :items="links" />
 
       <template #right>

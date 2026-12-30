@@ -14,7 +14,7 @@ Una tarea solo se marca cuando su validación pasó; anotar el comando y el resu
 | [x] | 4. Favoritas | `pnpm test`, `pnpm e2e` | `pnpm test` 11/11, `pnpm e2e` 5/5, 2026-12-30 |
 | [x] | 5. Guía para invitar a salir | `pnpm e2e` | `pnpm e2e` 6/6, 2026-12-30 |
 | [ ] | 6. Repaso y publicación | todo lo anterior, Lighthouse y prueba en móvil | repaso hecho 2026-12-30: pruebas en verde, Lighthouse accesibilidad 100 en las 4 páginas, 360 px sin desplazamiento; falta publicar y probar en móvil (pide permiso) |
-| [ ] | Revisión final independiente | sin fallos graves pendientes | |
+| [x] | Revisión final independiente | sin fallos graves pendientes | sin fallos críticos; 1 importante y 2 reclasificados, corregidos: `pnpm test` 12/12, `pnpm e2e` 8/8, 2026-12-30 |
 
 ## Pendiente del autor
 - [ ] Revisar las 250 frases en `app/data/phrases.ts` (antes de publicar; ya redactadas)
@@ -30,3 +30,11 @@ Una tarea solo se marca cuando su validación pasó; anotar el comando y el resu
 - `UApp` usa el idioma `es` de Nuxt UI para las etiquetas propias de sus componentes.
 - Los enlaces a Favoritas y Guía se añaden con sus páginas: `nuxt generate` falla si hay enlaces sin página.
 - Playwright arranca `serve` con `exec node_modules/.bin/serve`: con `pnpm exec` la suite no terminaba.
+
+### Menores pendientes de la revisión final
+- Al recargar se pierden el modo y el tono elegidos (no van a la URL).
+- "Restablecer favoritas" no explica nada si el almacenamiento está bloqueado.
+- El texto "Copiada" no se borra.
+- "Ver otras" deja la vista al final de la lista.
+- La página 404 sale en inglés.
+- Frases a mirar al revisarlas: "Ahora te toca demostrarme…", "No lo desaproveches" y regionalismos (boliche, te late, te provoca, se me da fatal, tranqui, tapas, papas).

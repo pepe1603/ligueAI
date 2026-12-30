@@ -87,7 +87,7 @@ export const PHRASES: Record<ModeId, Record<ToneId, string[]>> = {
       'Apuesto lo que quieras a que mi chiste malo es peor que el tuyo.',
       'Te aviso que mi sentido del humor crea costumbre.',
       'Hoy me siento con suerte: creo que te voy a sacar dos sonrisas seguidas.',
-      'No quiero presumir, pero preparo un silencio incómodo de primera. Mejor contéstame.',
+      'No quiero presumir, pero preparo un silencio incómodo de primera.',
       'Tienes cinco segundos para fingir que este mensaje no te hizo gracia.'
     ],
     romantico: [
@@ -153,7 +153,7 @@ export const PHRASES: Record<ModeId, Record<ToneId, string[]>> = {
       '¡Buenos días! Me debes una sonrisa, puedes pagarla en mensajes.'
     ],
     romantico: [
-      'Buenos días. Ojalá tu mañana empiece tan bonita como tú la haces para otros.',
+      'Buenos días. Ojalá tu mañana empiece tan bonita como la que tú regalas a los demás.',
       'Amaneció y me dieron ganas de saludarte. Que tengas un día precioso.',
       'Buenos días. Te deseo luz, calma y algo que te haga ilusión.',
       'Que hoy encuentres motivos pequeños para sonreír. Buen día.',
@@ -209,7 +209,7 @@ export const PHRASES: Record<ModeId, Record<ToneId, string[]>> = {
       'Voy sin rodeos: me gustaría verte. ¿Helado el domingo? Un no también está bien.',
       '¿Y si dejamos de escribirnos un rato y vamos por un café el sábado? Solo si te provoca.',
       'Tengo un lugar favorito que no le muestro a cualquiera. ¿Vamos el viernes? Si no te cuadra, me lo dices tranquilamente.',
-      'Sospecho que me ganas en los videojuegos. ¿Lo comprobamos en una sala de juegos el jueves? Puedes negarte, aunque perderías puntos imaginarios.',
+      'Sospecho que me ganas en los videojuegos. ¿Lo comprobamos en una sala de juegos el jueves? Si no te apetece, no pasa absolutamente nada.',
       'Me atrevo yo primero: ¿cena sencilla el sábado? Si prefieres que no, sin explicaciones.',
       '¿Te animas a una clase de baile el miércoles? Saldremos con pisotones o con anécdotas. Si no es lo tuyo, cero problema.',
       'Quiero saber si tu risa suena como la imagino. ¿Un paseo con café el domingo? Solo si a ti también te apetece.'
@@ -224,7 +224,7 @@ export const PHRASES: Record<ModeId, Record<ToneId, string[]>> = {
       'Encontré una librería con cafetería y pensé en ti. ¿Vamos el sábado? Si prefieres que no, está bien.',
       '¿Vamos el viernes a una función de cine al aire libre? Solo si te nace; tu comodidad va primero.',
       'Me gustaría conocerte mejor con un paseo junto al agua el domingo. Siéntete libre de decir que no.',
-      '¿Te animas a visitar juntos una exposición el sábado? Si el plan no te convence, no hay problema.'
+      '¿Te animas a visitar conmigo una exposición el sábado? Si el plan no te convence, no hay problema.'
     ],
     casual: [
       '¿Un café el jueves por la tarde? Si no puedes, todo bien.',

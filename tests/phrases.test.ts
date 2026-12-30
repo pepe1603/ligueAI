@@ -16,3 +16,8 @@ test('10 frases válidas por combinación y sin repetidas', () => {
   }
   expect(new Set(all.map(p => p.toLowerCase())).size).toBe(250)
 })
+
+test('sin género ni presión en las frases señaladas en la revisión', () => {
+  const all = Object.values(PHRASES).flatMap(tones => Object.values(tones).flat())
+  expect(all.filter(p => /\bjunt[oa]s\b|para otros|puntos imaginarios|mejor contéstame/i.test(p))).toEqual([])
+})

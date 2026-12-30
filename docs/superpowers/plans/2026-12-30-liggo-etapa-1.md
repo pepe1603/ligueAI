@@ -65,7 +65,7 @@ git switch feat/etapa-1
 **Interfaces:**
 - Produces: `MODES`, `TONES` (arrays `as const` de `{ id, label }`), `type ModeId`, `type ToneId` en `app/data/options.ts`.
 
-- [ ] **Step 1: Comprobar la plantilla antes de tocarla**
+- [x] **Step 1: Comprobar la plantilla antes de tocarla**
 
 ```bash
 git switch develop && git pull --ff-only origin develop && git switch -c feat/etapa-1
@@ -73,11 +73,11 @@ pnpm install && pnpm lint && pnpm typecheck
 ```
 Expected: sin errores. Si ya fallan, anotarlo en el seguimiento y avisar antes de seguir.
 
-- [ ] **Step 2: Preparar pruebas**
+- [x] **Step 2: Preparar pruebas**
 
 `pnpm add -D vitest @playwright/test serve`. Scripts nuevos en `package.json`: `generate: nuxt generate`, `test: vitest run tests`, `e2e: playwright test`. Cambiar `name` a `ligueai`. Añadir a `.gitignore`: `graphify-out`, `test-results`, `playwright-report`. Añadir a `ci.yml` el paso `pnpm run test`.
 
-- [ ] **Step 3: Escribir la prueba que falla**
+- [x] **Step 3: Escribir la prueba que falla**
 
 ```ts
 test('modos y tonos', () => {
@@ -87,7 +87,7 @@ test('modos y tonos', () => {
 ```
 Run: `ppnpm test`. Expected: FAIL (no existe `options`).
 
-- [ ] **Step 4: Implementar**
+- [x] **Step 4: Implementar**
 
 - `options.ts` según Global Constraints.
 - `app.vue`: título `ligueAI`, descripción propia y quitar `<AppCommandPalette />`.
@@ -95,7 +95,7 @@ Run: `ppnpm test`. Expected: FAIL (no existe `options`).
 - `index.vue`: texto "Genera el mensaje perfecto para romper el hielo, sacarle una sonrisa o invitar a salir sin sonar intenso." y un enlace por modo a `/generador?modo=<id>`.
 - `nuxt.config.ts`: `nitro.prerender.routes: ['/']` e `icon.clientBundle.scan: true` (sin servidor, los iconos deben ir en el paquete). Actualizar el comentario de la plantilla sobre no pregenerar: no hay imágenes, así que ipx no se usa.
 
-- [ ] **Step 5: Verificar y hacer commit**
+- [x] **Step 5: Verificar y hacer commit**
 
 Run: `ppnpm test && pnpm lint && pnpm typecheck` (PASS) y `pnpm dev` (el inicio muestra 5 enlaces). Las páginas enlazadas llegan en las tareas 3 a 5.
 Commit: `feat: proyecto base e inicio` y flujo de "Forma de trabajo".

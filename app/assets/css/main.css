@@ -34,7 +34,7 @@
 
   /* Texto: de mayor a menor enfasis */
   --ui-text: #3f3f46;
-  --ui-text-muted: #71717a;
+  --ui-text-muted: #52525b;
   --ui-text-dimmed: #a1a1aa;
   --ui-text-toned: #52525b;
   --ui-text-highlighted: #18181b;
@@ -58,9 +58,17 @@
   --ui-container: 1280px;
 }
 
+/* El rojo 500 con texto blanco no llega a 4.5:1 en claro; el 700 si.
+   En oscuro se mantiene el 400, que es el de Nuxt UI. */
+:root {
+  --ui-primary: var(--ui-color-primary-700);
+}
+
 /* Negro apurado, no puro: la escalera de grises permite elevar superficies
    y evita halation en el texto. Mantener este orden de luminosidad. */
 .dark {
+  --ui-primary: var(--ui-color-primary-400);
+
   --ui-bg: #0a0a0a;
   --ui-bg-muted: #121212;
   --ui-bg-elevated: #171717;

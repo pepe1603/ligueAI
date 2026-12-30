@@ -329,7 +329,7 @@ Lista ordenada: "Empieza con algo ligero."; "Busca un detalle personal."; "Coque
 - Modify: `README.md`
 - Modify: `app/assets/main.css` si el repaso lo pide
 
-- [ ] **Step 1: Repaso**
+- [x] **Step 1: Repaso**
 
 Run: `ppnpm test && pnpm lint && pnpm typecheck && pnpm e2e`. Expected: todo PASS.
 En las cuatro páginas: 360 px sin desplazamiento horizontal; todo alcanzable con teclado y con foco visible; accesibilidad en Lighthouse de 95 o más.

@@ -1,7 +1,7 @@
 {
-  "name": "nuxt-ui-template",
+  "name": "ligueai",
   "private": true,
-  "description": "Plantilla de Nuxt 4 con Nuxt UI y Tailwind CSS v4",
+  "description": "Frases en español para iniciar una conversación, sacar una sonrisa o invitar a salir",
   "license": "MIT",
   "type": "module",
   "scripts": {
@@ -10,7 +10,10 @@
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
     "lint": "eslint .",
-    "typecheck": "nuxt typecheck"
+    "typecheck": "nuxt typecheck",
+    "generate": "nuxt generate",
+    "test": "vitest run tests",
+    "e2e": "playwright test"
   },
   "dependencies": {
     "@iconify-json/lucide": "^1.2.137",
@@ -25,10 +28,13 @@
   },
   "devDependencies": {
     "@nuxt/eslint": "^1.17.0",
+    "@playwright/test": "^1.66.1",
     "@vueuse/nuxt": "^15.0.0",
     "eslint": "^10.11.0",
     "eslint-plugin-better-tailwindcss": "^4.7.0",
+    "serve": "^14.2.8",
     "typescript": "^6.0.3",
+    "vitest": "^5.1.2",
     "vue-tsc": "^3.3.11"
   },
   "packageManager": "pnpm@12.6.0"

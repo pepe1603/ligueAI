@@ -7,8 +7,8 @@ Una tarea solo se marca cuando su validación pasó; anotar el comando y el resu
 
 | Hecha | Tarea | Validación exigida | Resultado y fecha |
 |---|---|---|---|
-| [ ] | 0. Grafo inicial con graphify | existe `graphify-out/graph.json` | |
-| [ ] | 1. Base, opciones e inicio | `pnpm test`, `pnpm lint`, `pnpm typecheck` | |
+| [x] | 0. Grafo inicial con graphify | existe `graphify-out/graph.json` | grafo creado (175 nodos), 2026-12-30 |
+| [x] | 1. Base, opciones e inicio | `pnpm test`, `pnpm lint`, `pnpm typecheck` | los tres en verde; `pnpm dev`: 5 enlaces en el inicio, 2026-12-30 |
 | [ ] | 2. Las 250 frases | `pnpm test` | |
 | [ ] | 3. Generador y copiar | `pnpm test`, `pnpm e2e` | |
 | [ ] | 4. Favoritas | `pnpm test`, `pnpm e2e` | |
@@ -26,3 +26,5 @@ Una tarea solo se marca cuando su validación pasó; anotar el comando y el resu
 - [ ] Etapa 3: cuentas
 
 ## Notas y decisiones tomadas al construir
+- Contraste: en claro, `--ui-primary` pasa al rojo 700 y `--ui-text-muted` se oscurece (el 500 con texto blanco no llega a 4.5:1).
+- `UApp` usa el idioma `es` de Nuxt UI para las etiquetas propias de sus componentes.

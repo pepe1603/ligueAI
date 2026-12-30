@@ -51,12 +51,15 @@ export default defineNuxtConfig({
     }
   },
 
-  // A proposito no hay routeRules con prerender: prerenderear '/' hace que
-  // nitro emita solo output estatico, y en estatico no hay runtime que sirva
-  // las variantes de ipx, asi que /_ipx daba 404. Con SSR el handler de ipx
-  // viaja al build y las imagenes se optimizan tambien en produccion.
-
   compatibilityDate: '2026-06-30',
+
+  // La web se genera estatica (`pnpm generate`): no hay servidor que sirva ipx,
+  // pero tampoco hay imagenes que optimizar.
+  nitro: {
+    prerender: {
+      routes: ['/']
+    }
+  },
 
   eslint: {
     config: {
@@ -71,6 +74,13 @@ export default defineNuxtConfig({
     families: [
       { name: 'Inter', weights: [400, 600, 700, 900] }
     ]
+  },
+
+  // Sin servidor, los iconos tienen que ir en el paquete del cliente.
+  icon: {
+    clientBundle: {
+      scan: true
+    }
   },
 
   // ipx es el proveedor por defecto y optimiza en local, sin servicios

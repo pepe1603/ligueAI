@@ -3,7 +3,8 @@
 // El ancho sale de --ui-container (assets/css/main.css).
 const links = [
   { label: 'Inicio', to: '/' },
-  { label: 'Favoritas', to: '/favoritas' }
+  { label: 'Favoritas', to: '/favoritas' },
+  { label: 'Guía', to: '/guia' }
 ]
 </script>
 

@@ -13,7 +13,7 @@ Una tarea solo se marca cuando su validación pasó; anotar el comando y el resu
 | [x] | 3. Generador y copiar | `pnpm test`, `pnpm e2e` | `pnpm test` 5/5, `pnpm e2e` 2/2, 2026-12-30 |
 | [x] | 4. Favoritas | `pnpm test`, `pnpm e2e` | `pnpm test` 11/11, `pnpm e2e` 5/5, 2026-12-30 |
 | [x] | 5. Guía para invitar a salir | `pnpm e2e` | `pnpm e2e` 6/6, 2026-12-30 |
-| [ ] | 6. Repaso y publicación | todo lo anterior, Lighthouse y prueba en móvil | |
+| [ ] | 6. Repaso y publicación | todo lo anterior, Lighthouse y prueba en móvil | repaso hecho 2026-12-30: pruebas en verde, Lighthouse accesibilidad 100 en las 4 páginas, 360 px sin desplazamiento; falta publicar y probar en móvil (pide permiso) |
 | [ ] | Revisión final independiente | sin fallos graves pendientes | |
 
 ## Pendiente del autor

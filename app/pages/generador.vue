@@ -45,7 +45,7 @@ onMounted(() => {
         Generador de frases
       </h1>
 
-      <div class="mt-4 grid grid-cols-2 gap-3">
+      <div class="mt-4 grid gap-3 sm:grid-cols-2">
         <UFormField label="Modo">
           <USelect
             v-model="mode"

@@ -9,7 +9,7 @@ Una tarea solo se marca cuando su validación pasó; anotar el comando y el resu
 |---|---|---|---|
 | [x] | 0. Grafo inicial con graphify | existe `graphify-out/graph.json` | grafo creado (175 nodos), 2026-12-30 |
 | [x] | 1. Base, opciones e inicio | `pnpm test`, `pnpm lint`, `pnpm typecheck` | los tres en verde; `pnpm dev`: 5 enlaces en el inicio, 2026-12-30 |
-| [ ] | 2. Las 250 frases | `pnpm test` | |
+| [x] | 2. Las 250 frases | `pnpm test` | en verde, 2026-12-30; pendiente la revisión del autor |
 | [ ] | 3. Generador y copiar | `pnpm test`, `pnpm e2e` | |
 | [ ] | 4. Favoritas | `pnpm test`, `pnpm e2e` | |
 | [ ] | 5. Guía para invitar a salir | `pnpm e2e` | |
@@ -17,7 +17,7 @@ Una tarea solo se marca cuando su validación pasó; anotar el comando y el resu
 | [ ] | Revisión final independiente | sin fallos graves pendientes | |
 
 ## Pendiente del autor
-- [ ] Revisar las 250 frases (antes de publicar)
+- [ ] Revisar las 250 frases en `app/data/phrases.ts` (antes de publicar; ya redactadas)
 - [ ] Subdominio, acceso al VPS y servidor web (tarea 6)
 - [ ] Permiso para publicar y para la release en `main`
 

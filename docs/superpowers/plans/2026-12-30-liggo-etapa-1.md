@@ -110,7 +110,7 @@ Commit: `feat: proyecto base e inicio` y flujo de "Forma de trabajo".
 - Consumes: `MODES`, `TONES`, `ModeId`, `ToneId`.
 - Produces: `PHRASES: Record<ModeId, Record<ToneId, string[]>>`.
 
-- [ ] **Step 1: Escribir la prueba que falla**
+- [x] **Step 1: Escribir la prueba que falla**
 
 ```ts
 test('10 frases válidas por combinación y sin repetidas', () => {
@@ -130,17 +130,17 @@ test('10 frases válidas por combinación y sin repetidas', () => {
 ```
 Run: `pnpm test`. Expected: FAIL (no existe `phrases`).
 
-- [ ] **Step 2: Redactar las frases**
+- [x] **Step 2: Redactar las frases**
 
 Español neutro, sin suponer el género de quien escribe ni de quien recibe, sin nombres propios ni huecos que rellenar. Cumplen las reglas de contenido de Global Constraints. Las de `invitar-salir` proponen un plan concreto y permiten decir que no.
 
-- [ ] **Step 3: Verificar** `pnpm test` → PASS.
+- [x] **Step 3: Verificar** `pnpm test` → PASS.
 
 - [ ] **Step 4: Revisión del autor**
 
 Pedir al autor que lea y corrija las 250 frases. Se puede seguir con las tareas 3 a 5 mientras tanto, pero no publicar sin su visto bueno.
 
-- [ ] **Step 5: Commit** `feat: frases iniciales` y flujo de "Forma de trabajo"
+- [x] **Step 5: Commit** `feat: frases iniciales` y flujo de "Forma de trabajo"
 
 ### Task 3: Generador y copiar
 

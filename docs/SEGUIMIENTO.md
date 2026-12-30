@@ -10,7 +10,7 @@ Una tarea solo se marca cuando su validación pasó; anotar el comando y el resu
 | [x] | 0. Grafo inicial con graphify | existe `graphify-out/graph.json` | grafo creado (175 nodos), 2026-12-30 |
 | [x] | 1. Base, opciones e inicio | `pnpm test`, `pnpm lint`, `pnpm typecheck` | los tres en verde; `pnpm dev`: 5 enlaces en el inicio, 2026-12-30 |
 | [x] | 2. Las 250 frases | `pnpm test` | en verde, 2026-12-30; pendiente la revisión del autor |
-| [ ] | 3. Generador y copiar | `pnpm test`, `pnpm e2e` | |
+| [x] | 3. Generador y copiar | `pnpm test`, `pnpm e2e` | `pnpm test` 5/5, `pnpm e2e` 2/2, 2026-12-30 |
 | [ ] | 4. Favoritas | `pnpm test`, `pnpm e2e` | |
 | [ ] | 5. Guía para invitar a salir | `pnpm e2e` | |
 | [ ] | 6. Repaso y publicación | todo lo anterior, Lighthouse y prueba en móvil | |
@@ -28,3 +28,5 @@ Una tarea solo se marca cuando su validación pasó; anotar el comando y el resu
 ## Notas y decisiones tomadas al construir
 - Contraste: en claro, `--ui-primary` pasa al rojo 700 y `--ui-text-muted` se oscurece (el 500 con texto blanco no llega a 4.5:1).
 - `UApp` usa el idioma `es` de Nuxt UI para las etiquetas propias de sus componentes.
+- Los enlaces a Favoritas y Guía se añaden con sus páginas: `nuxt generate` falla si hay enlaces sin página.
+- Playwright arranca `serve` con `exec node_modules/.bin/serve`: con `pnpm exec` la suite no terminaba.

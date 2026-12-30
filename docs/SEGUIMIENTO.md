@@ -11,7 +11,7 @@ Una tarea solo se marca cuando su validación pasó; anotar el comando y el resu
 | [x] | 1. Base, opciones e inicio | `pnpm test`, `pnpm lint`, `pnpm typecheck` | los tres en verde; `pnpm dev`: 5 enlaces en el inicio, 2026-12-30 |
 | [x] | 2. Las 250 frases | `pnpm test` | en verde, 2026-12-30; pendiente la revisión del autor |
 | [x] | 3. Generador y copiar | `pnpm test`, `pnpm e2e` | `pnpm test` 5/5, `pnpm e2e` 2/2, 2026-12-30 |
-| [ ] | 4. Favoritas | `pnpm test`, `pnpm e2e` | |
+| [x] | 4. Favoritas | `pnpm test`, `pnpm e2e` | `pnpm test` 11/11, `pnpm e2e` 5/5, 2026-12-30 |
 | [ ] | 5. Guía para invitar a salir | `pnpm e2e` | |
 | [ ] | 6. Repaso y publicación | todo lo anterior, Lighthouse y prueba en móvil | |
 | [ ] | Revisión final independiente | sin fallos graves pendientes | |

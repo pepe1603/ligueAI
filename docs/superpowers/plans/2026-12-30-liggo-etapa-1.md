@@ -228,7 +228,7 @@ Run: `pnpm exec playwright install chromium && pnpm e2e`. Expected: PASS.
   - `createFavorites(getStorage: () => Storage)` → `{ read(): string[] | null; add(text: string): boolean; remove(text: string): boolean; reset(): boolean }`. Clave `ligueai:favoritas`. `read()` devuelve `null` si el almacenamiento no sirve; `add` y `remove` devuelven `false` sin sobrescribir nada.
   - `useFavorites()` → `{ items: Ref<string[]>; available: Ref<boolean>; toggle(text: string): void; reset(): void }`
 
-- [ ] **Step 1: Escribir las pruebas que fallan**
+- [x] **Step 1: Escribir las pruebas que fallan**
 
 `fake(initial?)` es un `Storage` en memoria definido en la prueba.
 
@@ -267,16 +267,16 @@ test('almacenamiento bloqueado o lleno', () => {
 ```
 Run: `pnpm test`. Expected: FAIL.
 
-- [ ] **Step 2: Implementar y verificar** `pnpm test` → PASS.
+- [x] **Step 2: Implementar y verificar** `pnpm test` → PASS.
 
-- [ ] **Step 3: Interfaz**
+- [x] **Step 3: Interfaz**
 
 - En el generador, botón "Favorita" con `aria-pressed`.
 - `favoritas.vue`: lista con "Copiar" y "Quitar"; mensaje si está vacía.
 - Si `available` es `false`: "No se pueden guardar favoritas en este navegador." y un botón "Restablecer favoritas" con confirmación.
 - `useFavorites` lee en `onMounted` y al recibir el evento `storage`.
 
-- [ ] **Step 4: Prueba en navegador**
+- [x] **Step 4: Prueba en navegador**
 
 ```ts
 test('la favorita sigue tras recargar y se puede quitar', async ({ page }) => {
@@ -291,7 +291,7 @@ test('la favorita sigue tras recargar y se puede quitar', async ({ page }) => {
 ```
 Run: `pnpm e2e`. Expected: PASS.
 
-- [ ] **Step 5: Commit** `feat: favoritas` y flujo de "Forma de trabajo"
+- [x] **Step 5: Commit** `feat: favoritas` y flujo de "Forma de trabajo"
 
 ### Task 5: Guía para invitar a salir
 

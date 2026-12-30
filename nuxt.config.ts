@@ -57,7 +57,7 @@ export default defineNuxtConfig({
   // pero tampoco hay imagenes que optimizar.
   nitro: {
     prerender: {
-      routes: ['/', '/generador']
+      routes: ['/', '/generador', '/favoritas']
     }
   },
 

@@ -9,6 +9,7 @@ const mode = ref(parseSelection({}).mode)
 const tone = ref(parseSelection({}).tone)
 const phrases = ref<string[]>([])
 let seen: string[] = []
+const { items: favorites, available, toggle } = useFavorites()
 
 function next() {
   const result = pickPhrases(PHRASES[mode.value][tone.value], seen, 5)
@@ -63,12 +64,29 @@ onMounted(() => {
         </UFormField>
       </div>
 
+      <UAlert
+        v-if="!available"
+        class="mt-4"
+        color="neutral"
+        variant="subtle"
+        title="No se pueden guardar favoritas en este navegador."
+      />
+
       <ul class="mt-6 flex flex-col gap-3">
         <li
           v-for="phrase in phrases"
           :key="phrase"
         >
-          <PhraseCard :text="phrase" />
+          <PhraseCard :text="phrase">
+            <UButton
+              label="Favorita"
+              :icon="favorites.includes(phrase) ? 'i-lucide-heart-minus' : 'i-lucide-heart'"
+              :aria-pressed="favorites.includes(phrase)"
+              color="neutral"
+              :variant="favorites.includes(phrase) ? 'solid' : 'ghost'"
+              @click="toggle(phrase)"
+            />
+          </PhraseCard>
         </li>
       </ul>
 

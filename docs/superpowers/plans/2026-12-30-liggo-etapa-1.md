@@ -156,7 +156,7 @@ Pedir al autor que lea y corrija las 250 frases. Se puede seguir con las tareas 
   - `copyText(text: string, clipboard: Pick<Clipboard, 'writeText'> | undefined): Promise<boolean>`
   - `<PhraseCard :text="string" />`, con botón "Copiar" y un `<slot />` para más botones.
 
-- [ ] **Step 1: Escribir las pruebas que fallan**
+- [x] **Step 1: Escribir las pruebas que fallan**
 
 ```ts
 test('parámetros inválidos usan los valores por defecto', () => {
@@ -184,9 +184,9 @@ test('copiar devuelve false si no se puede', async () => {
 ```
 Run: `pnpm test`. Expected: FAIL.
 
-- [ ] **Step 2: Implementar las tres funciones** y verificar: `pnpm test` → PASS.
+- [x] **Step 2: Implementar las tres funciones** y verificar: `pnpm test` → PASS.
 
-- [ ] **Step 3: Página y tarjeta**
+- [x] **Step 3: Página y tarjeta**
 
 - Dos `USelect` dentro de `UFormField` (Modo, Tono), inicializados con `parseSelection(route.query)`.
 - Las frases se eligen solo en el cliente (`onMounted` y al cambiar la selección), nunca al pregenerar.
@@ -194,7 +194,7 @@ Run: `pnpm test`. Expected: FAIL.
 - "Copiar" pasa `navigator.clipboard` a `copyText` y muestra "Copiada" o "No se pudo copiar. Mantén pulsada la frase." en una zona `aria-live="polite"`.
 - Añadir `/generador` a `nitro.prerender.routes`.
 
-- [ ] **Step 4: Prueba en navegador**
+- [x] **Step 4: Prueba en navegador**
 
 `playwright.config.ts`: `testDir: 'e2e'`, `webServer.command: 'pnpm generate && pnpm exec serve .output/public -l 4173'`, `baseURL: 'http://localhost:4173'`, ventana de 360×740.
 
@@ -213,7 +213,7 @@ test('genera, cambia y no falla al recargar', async ({ page }) => {
 ```
 Run: `pnpm exec playwright install chromium && pnpm e2e`. Expected: PASS.
 
-- [ ] **Step 5: Commit** `feat: generador de frases` y flujo de "Forma de trabajo"
+- [x] **Step 5: Commit** `feat: generador de frases` y flujo de "Forma de trabajo"
 
 ### Task 4: Favoritas
 

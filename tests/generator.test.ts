@@ -10,6 +10,13 @@ test('parámetros inválidos usan los valores por defecto', () => {
   expect(parseSelection({ modo: 'buenos-dias', tono: 'casual' })).toEqual({ mode: 'buenos-dias', tone: 'casual' })
 })
 
+test('confianza y contexto solo si son válidos', () => {
+  expect(parseSelection({ confianza: 'poca', contexto: 'citas' })).toMatchObject({ confidence: 'poca', context: 'citas' })
+  const none = parseSelection({ confianza: 'x', contexto: ['citas'] })
+  expect(none.confidence).toBeUndefined()
+  expect(none.context).toBeUndefined()
+})
+
 test('muestra las no vistas antes de repetir', () => {
   const all = Array.from({ length: 10 }, (_, i) => `f${i}`)
   const a = pickPhrases(all, [], 5)

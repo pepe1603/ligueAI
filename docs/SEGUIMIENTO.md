@@ -21,8 +21,11 @@ Una tarea solo se marca cuando su validación pasó; anotar el comando y el resu
 - [ ] Subdominio, acceso al VPS y servidor web (tarea 6)
 - [ ] Permiso para publicar y para la release en `main`
 
+## Etapa 2: base generada más IA en vivo ([diseño](superpowers/specs/2026-12-31-etapa-2-hibrida-design.md))
+- [ ] 2A: base ampliada, web estática ([plan](superpowers/plans/2026-12-31-etapa-2a.md), rama `feat/etapa-2a`)
+- [ ] 2B: frases nuevas en vivo (sin plan todavía)
+
 ## Etapas siguientes (sin plan todavía)
-- [ ] Etapa 2: IA con límites (falta elegir proveedor)
 - [ ] Etapa 3: cuentas
 
 ## Notas y decisiones tomadas al construir

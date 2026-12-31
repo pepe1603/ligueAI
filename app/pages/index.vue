@@ -5,13 +5,22 @@ import { MODES } from '../data/options'
 <template>
   <UPage>
     <div class="mx-auto max-w-md py-12 text-center">
-      <h1 class="text-highlighted text-4xl font-bold">
-        ligueAI
-      </h1>
-
-      <p class="text-muted mt-4">
-        Genera el mensaje perfecto para romper el hielo, sacarle una sonrisa o invitar a salir sin sonar intenso.
-      </p>
+      <UCard class="mb-6">
+        <UIcon
+          name="i-lucide-message-circle-heart"
+          class="text-primary size-12"
+          aria-hidden="true"
+        />
+        <GradientTitle
+          size="sm"
+          class="mt-3"
+        >
+          ligueAI · Frases para ligar con IA
+        </GradientTitle>
+        <p class="text-muted mt-4">
+          Elige un momento y un tono, y copia una frase para romper el hielo o invitar a salir, con el toque justo de coqueteo.
+        </p>
+      </UCard>
 
       <ul class="mt-8 flex flex-col gap-3">
         <li

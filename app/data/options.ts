@@ -14,5 +14,20 @@ export const TONES = [
   { id: 'elegante', label: 'Elegante' }
 ] as const
 
+export const CONFIDENCES = [
+  { id: 'poca', label: 'Poca' },
+  { id: 'media', label: 'Media' },
+  { id: 'mucha', label: 'Mucha' }
+] as const
+
+export const CONTEXTS = [
+  { id: 'whatsapp', label: 'WhatsApp' },
+  { id: 'instagram', label: 'Instagram' },
+  { id: 'citas', label: 'App de citas' },
+  { id: 'persona', label: 'En persona' }
+] as const
+
+export type ConfidenceId = typeof CONFIDENCES[number]['id']
+export type ContextId = typeof CONTEXTS[number]['id']
 export type ModeId = typeof MODES[number]['id']
 export type ToneId = typeof TONES[number]['id']

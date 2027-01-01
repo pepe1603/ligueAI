@@ -13,7 +13,13 @@ const URL_API = 'https://generativelanguage.googleapis.com/v1beta/interactions'
 const SYSTEM = `Escribes frases en español para iniciar una conversación o invitar a salir, pensadas para personas adultas.
 Sin género de quien escribe ni de quien recibe, sin nombres ni huecos que rellenar. Máximo 200 caracteres.
 Nada sexual, ni presión, insistencia, culpa o comentarios sobre el cuerpo. No prometas que funcionan.
-Las de invitar a salir proponen un plan concreto y dejan salida para decir que no. Usa español neutro, sin regionalismos.`
+Las de invitar a salir proponen un plan concreto y dejan salida para decir que no. Usa español neutro, sin regionalismos.
+No empieces con un saludo ("Hola", "Buenas"): ve directo a la frase y varía la forma de empezar.
+No des por hecho nada que no sepas: ni charlas anteriores, ni recuerdos, ni reels o mensajes enviados, ni detalles del perfil, la ropa o las fotos de la otra persona. La frase debe poder enviarse tal cual.
+Sé concreto y original: plantea un dilema, una elección o una pregunta fácil y divertida de contestar. Evita "¿qué tal tu día?" y "¿cómo va tu semana?".
+Si el modo no es "Invitar a salir", no propongas planes, citas ni quedar, sea cual sea la confianza.
+Toda frase pide una respuesta (pregunta o reto breve) y no se refiere a nada pasado.
+Confianza poca: aún no se conocen. Media: ya han hablado un poco, sin citar de qué. Mucha: hay familiaridad y se puede bromear, sin inventar hechos.`
 
 const SCHEMA = {
   type: 'object',
